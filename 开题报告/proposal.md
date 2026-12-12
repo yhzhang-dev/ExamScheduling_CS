@@ -18,9 +18,9 @@
 
 教育时间表问题包含课程排课和考试编排等不同类型。高校课程排课通常同时涉及教师、班级、教室、周学时和课程分布要求。公开的课程排课模型和教育时间表综述可为约束分类、评价指标及实验设计提供参考 [1][2]。
 
-已有方法包括贪心启发式、遗传算法、模拟退火和混合搜索。贪心可用于较快构造初始课表；遗传算法通过种群和遗传操作探索不同方案；模拟退火通过邻域移动及一定概率接受较差方案进行搜索。各方法的效果依赖编码、约束处理和参数，本课题以遗传算法为主求解器，通过与简单贪心基线比较评价效果。
+已有方法包括贪心启发式、遗传算法、模拟退火和混合搜索 [4]。贪心可用于较快构造初始课表；遗传算法通过种群和遗传操作探索不同方案；模拟退火通过邻域移动及一定概率接受较差方案进行搜索。各方法的效果依赖编码、约束处理和参数 [5]，本课题以遗传算法为主求解器，通过与简单贪心基线比较评价效果。
 
-已收集的《改进遗传算法求解新高考背景下的排课问题》研究高中走班场景，可作为遗传操作和约束处理的参考，其规则需根据高校行政班场景重新设计 [3]。开源 CourseArragement 项目可作为导入、课表展示和排课流程的工程参考，引用或复用时记录来源，遵守原项目许可证 [4]。
+已收集的《改进遗传算法求解新高考背景下的排课问题》研究高中走班场景，可作为遗传操作和约束处理的参考，其规则需根据高校行政班场景重新设计 [3]。开源 CourseArragement 项目可作为导入、课表展示和排课流程的工程参考，引用或复用时记录来源，遵守原项目许可证 [6]。
 
 本课题采用成熟算法开展工程实现与实证比较，贡献重点为本校场景的约束建模、遗传求解流程和可解释的排课结果。
 
@@ -97,14 +97,18 @@
 3. 有来源说明的本校试点数据、模拟数据与可复现对比结果。
 4. 毕业论文、必要的设计说明、测试记录和演示材料。
 
-## 七、参考文献与核对说明
+## 七、参考文献
 
 [1] Ceschia S, Di Gaspero L, Schaerf A. Educational timetabling: Problems, benchmarks, and state-of-the-art results[J]. European Journal of Operational Research, 2023, 308(1): 1-18.
 
-[2] Di Gaspero L, McCollum B, Schaerf A. The second international timetabling competition (ITC-2007): Curriculum-based course timetabling (track 3)[R]. 2007.
+[2] Di Gaspero L, McCollum B, Schaerf A. The second international timetabling competition (ITC-2007): Curriculum-based course timetabling (track 3)[R]. Belfast: Queen's University, 2007.
 
-[3] 改进遗传算法求解新高考背景下的排课问题[J]. 华东师范大学学报（自然科学版）, 2020(4): 108-123. DOI: 10.3969/j.issn.1000-5641.201921008.（作者字段待核对补齐）
+[3] 徐向阳, 刘文伟, 傅蝶, 等. 改进遗传算法求解新高考背景下的排课问题[J]. 华东师范大学学报（自然科学版）, 2020(4): 108-123. DOI: 10.3969/j.issn.1000-5641.201921008.
 
-[4] javashub. CourseArragement[EB/OL]. https://github.com/javashub/CourseArragement, 访问日期：2026-11-10.
+[4] Burke E K, Petrovic S. Recent research directions in automated timetabling[J]. European Journal of Operational Research, 2002, 140(2): 266-280.
 
-以上为当前写作参考条目，提交前需核对原文并按学校要求补充数量、作者与著录格式。参考文献表是候选资料清单，引用编号以本文为准，提交前需逐项筛选与核对。
+[5] 郝星星. 组合优化问题的表示方式与进化优化算法研究[D]. 西安: 西安电子科技大学, 2019.
+
+[6] javashub. CourseArragement[EB/OL]. https://github.com/javashub/CourseArragement, 2026-11-10.
+
+说明：[1]–[6] 的著录信息已逐条核对；[3] 的作者依据期刊官网页面补齐，[4][5] 用于支撑求解方法与编码表示的论述。
